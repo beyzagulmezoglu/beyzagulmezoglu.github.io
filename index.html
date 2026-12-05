@@ -50,7 +50,7 @@ h2 { font-size: 20px; font-weight: 500; font-variant: small-caps; letter-spacing
 .toggle[aria-expanded="true"]::after { content: " \2212"; }
 .pill-link { color: var(--accent); background: transparent; }
 .pill-link:hover { text-decoration: none; background: var(--accent); color: #fff; }
-.new-tag { color: #c62828; font-weight: 600; font-size: 12px; letter-spacing: 0.03em; }
+.new-tag { color: #c62828; font-weight: 600; font-size: 12.5px; letter-spacing: 0.03em; align-self: center; margin-right: -2px; }
 .pill-link:hover .new-tag { color: #fff; }
 .status-tag { font-size: 13.5px; line-height: 1.5; color: var(--muted); border: 1px solid #c9c9c9; border-radius: 999px; padding: 2px 12px; cursor: default; }
 .panel { margin-top: 10px; font-size: 15px; color: var(--muted); }
@@ -94,13 +94,27 @@ h2 { font-variant: normal; font-size: 26px; font-weight: 500; letter-spacing: 0;
 section { scroll-margin-top: 70px; }
 .about { padding-top: 0; }
 
+
+/* Spread-out sidebar */
+.sidebar h1 { margin-bottom: 30px; }
+.sidebar .photo { width: 220px; height: 264px; border-radius: 6px; box-shadow: 0 6px 18px rgba(20, 40, 80, 0.12); }
+.accent-bar { margin: 30px auto 26px; }
+.role { line-height: 1.7; }
+.role-dept { color: var(--muted); font-size: 14px; }
+.cv-button { margin-top: 26px; }
+.contact { margin-top: 30px; }
+.contact li { margin-bottom: 12px; }
+.icon-row { margin-top: 26px; display: flex; justify-content: center; gap: 26px; }
+.icon-row a { color: var(--muted); font-size: 22px; line-height: 1; }
+.icon-row a:hover { color: var(--accent); text-decoration: none; }
+
 /* Phones */
 @media (max-width: 820px) {
   .top-nav { gap: 16px; font-size: 14px; overflow-x: auto; flex-wrap: nowrap; white-space: nowrap; }
   h2 { font-size: 23px; }
   .layout { grid-template-columns: 1fr; gap: 28px; padding-top: 40px; }
   .sidebar { position: static; text-align: center; }
-  .photo { width: 150px; height: 180px; margin: 0 auto; }
+  .sidebar .photo { width: 170px; height: 204px; margin: 0 auto; }
   .links a { margin: 0 8px; }
   .about { padding-top: 0; }
 }
@@ -115,12 +129,16 @@ section { scroll-margin-top: 70px; }
     <img class="photo" src="pictures/profile.jpg" alt="Beyza Gulmezoglu">
     <span class="accent-bar" aria-hidden="true"></span>
     <div class="id">
-        <p class="role"><span class="role-title">PhD Candidate</span><br><span class="role-inst">London School of Economics</span></p>
+        <p class="role"><span class="role-title">PhD Candidate</span><br><span class="role-inst">London School of Economics</span><br><span class="role-dept">Department of Economics</span></p>
         <a class="cv-button" href="cv/CV_2026.pdf" target="_blank">Download CV</a>
         <ul class="contact">
             <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:b.n.gulmezoglu@lse.ac.uk">b.n.gulmezoglu@lse.ac.uk</a></li>
             <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/in/beyza-gulmezoglu" target="_blank">linkedin.com/in/beyza-gulmezoglu</a></li>
         </ul>
+        <p class="icon-row">
+            <a href="mailto:b.n.gulmezoglu@lse.ac.uk" aria-label="Email" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/beyza-gulmezoglu" target="_blank" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </p>
     </div>
 </header>
 
@@ -136,8 +154,7 @@ section { scroll-margin-top: 70px; }
 
     <section id="about" class="about">
         <h2><span class="num">01 /</span>About</h2>
-        <p>I am a PhD candidate in Economics at the London School of Economics.</p>
-        <p>My research is in <strong>development economics</strong> and <strong>political economy</strong>.</p>
+        <p>Hi there! I&rsquo;m an Economics PhD candidate at the London School of Economics. My research focuses on <strong>development and political economy</strong>.</p>
     </section>
 
     <section id="research">
@@ -147,7 +164,8 @@ section { scroll-margin-top: 70px; }
             <h3><a class="title-link" href="drafts/wb_geography.pdf" target="_blank">The Geography of Development Programs</a></h3>
             <p class="authors">with <a href="https://www.martamorando.com/" target="_blank">Marta Morando</a> and <a href="https://sites.google.com/view/eddyzou/home" target="_blank">Eddy Zou</a></p>
             <div class="toggles">
-                <a class="pill-link" href="drafts/wb_geography.pdf" target="_blank">Draft <span class="new-tag">NEW!</span></a>
+                <span class="new-tag">NEW!</span>
+                <a class="pill-link" href="drafts/wb_geography.pdf" target="_blank">Draft</a>
                 <button class="toggle" type="button" aria-expanded="false" data-target="abs-1">Abstract</button>
                 <button class="toggle" type="button" aria-expanded="false" data-target="info-1">Funding &amp; presentations</button>
             </div>
