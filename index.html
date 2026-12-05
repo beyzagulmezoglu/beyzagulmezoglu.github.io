@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <style>
 :root { --ink: #1c1c1c; --muted: #5c5c5c; --accent: #2b5fae; --line: #e3e3e3; }
 * { box-sizing: border-box; }
@@ -108,6 +108,15 @@ section { scroll-margin-top: 70px; }
 .icon-row a { color: var(--muted); font-size: 22px; line-height: 1; }
 .icon-row a:hover { color: var(--accent); text-decoration: none; }
 
+.award { font-size: 15px; color: var(--ink); margin: 0 0 14px; }
+.award i { color: var(--accent); margin-right: 8px; }
+
+.top-nav a { font-weight: 600; }
+h2 { font-weight: 700; }
+.about p { hyphens: manual; text-align: left; }
+
+.panel p.note { font-size: 13px; font-style: italic; color: var(--muted); margin-top: 2px; }
+
 /* Phones */
 @media (max-width: 820px) {
   .top-nav { gap: 16px; font-size: 14px; overflow-x: auto; flex-wrap: nowrap; white-space: nowrap; }
@@ -154,7 +163,7 @@ section { scroll-margin-top: 70px; }
 
     <section id="about" class="about">
         <h2><span class="num">01 /</span>About</h2>
-        <p>Hi there! I&rsquo;m an Economics PhD candidate at the London School of Economics. My research focuses on <strong>development and political economy</strong>.</p>
+        <p>I am an Economics PhD candidate at the London School of Economics. My research focuses on <strong>development and political economy</strong>.</p>
     </section>
 
     <section id="research">
@@ -173,7 +182,8 @@ section { scroll-margin-top: 70px; }
             <div class="panel" id="abs-1" hidden><p>International organisations devote substantial resources to improving the economic lives of the poor. Yet we know little about how these resources are distributed and why. In this paper, we provide the first systematic evidence on where development programs go within countries. We assemble a new dataset linking roughly 5,000 geocoded World Bank projects across 130 countries over 1995–2023 to district-level nighttime lights and complete records of the personnel assigned to each project. We find that World Bank projects flow disproportionately to richer areas: only 31% of all projects land in districts significantly poorer than their neighbours within the same province; in sharp contrast, 51% of projects exhibit positive “site selection,” landing in districts significantly richer than neighboring districts. The pattern is pervasive across sectors and is not explained by population-based targeting. It does not reflect a gain in performance: projects in richer areas are no more successful according to the World Bank’s own independent ratings. Supply-side factors related to World Bank personnel help explain where projects are located. Through a variance decomposition, we document that World Bank project managers account for a sizeable share of the total variation in site selection, more than year, sector, and country fixed effects combined. These findings suggest that where aid goes within countries is shaped not only by the needs of the recipient country but also by the organizational structure of the agencies that deliver it.</p></div>
             <div class="panel" id="info-1" hidden>
                 <p><span class="label">Funding:</span> STICERD</p>
-                <p><span class="label">Presentations:</span> LSE Department of Economics; IFS/STICERD/UCL Development Work in Progress Seminar; Warwick-LSE Political Economy Conference; World Bank 11th Urbanization and Development Conference*; Yale Y-Rise Conference 2026*</p>
+                <p><span class="label">Presentations:</span> LSE Department of Economics; IFS/STICERD/UCL Development Work in Progress Seminar; Warwick-LSE Political Economy Conference; CSAE Oxford (March 2027)*; Yale Y-Rise Conference 2026*</p>
+                <p class="note">* Upcoming</p>
             </div>
         </article>
 
@@ -187,7 +197,8 @@ section { scroll-margin-top: 70px; }
             <div class="panel" id="abs-2" hidden><p>We characterize the relationship between marital status and labor market outcomes across genders and 45 countries. Our analysis shows that marriage is associated with large labor market penalties for women and premiums for men — and that divorce sharply reverses both. Using repeated cross-section data covering 33 million individuals between 2000 and 2024, we employ a cohort-matching approach to construct a synthetic panel. Higher marriage rates are associated with lower employment, a shift to part-time work, and lower income for women, while the exact opposite holds for men. These patterns reverse for divorce: women gain on average, and men lose, across various employment and income measures. We hypothesize that this is largely driven by household specialization in which women disproportionally take on domestic tasks, an arrangement from which men’s labor market outcomes benefit. In support of this channel, we show that the divorce penalty for men is concentrated entirely among fathers. We further show that the marriage penalty is distinct from the child penalty: women without children experience it equally. Recovery from the marriage penalty depends on the nature of its drivers. Women in low-skill occupations exhibit larger divorce premiums than their high-skill counterparts, offering suggestive evidence that state factors, as compared to flow factors, are harder to reverse. Turning to cross-country heterogeneity, the male marriage premium is largest in lower-income, higher-inequality countries and attenuates along the development spectrum. Analysis of legal frameworks reveals two further results: higher barriers to divorce are associated with larger divorce premiums for women, consistent with positive selection into divorce; and women re-enter the labor force upon divorce even where doing so costs them their alimony entitlements, pointing toward preference rather than financial necessity as the dominant driver of re-entry.</p></div>
             <div class="panel" id="info-2" hidden>
                 <p><span class="label">Funding:</span> STICERD and Hub for Equal Representation (H.E.R.)</p>
-                <p><span class="label">Presentations:</span> LSE Applied Microeconomics Seminar</p>
+                <p><span class="label">Presentations:</span> LSE Applied Microeconomics Seminar; LSE Gender and Family Economics Workshop (January 2027)*</p>
+                <p class="note">* Upcoming</p>
             </div>
         </article>
 
@@ -229,6 +240,7 @@ section { scroll-margin-top: 70px; }
 
     <section id="teaching">
         <h2><span class="num">04 /</span>Graduate Teaching</h2>
+        <p class="award"><i class="fa-solid fa-award" aria-hidden="true"></i>Winner of the LSE Class Teacher Award, 2026</p>
         <p class="teach-place">London School of Economics, School of Public Policy</p>
         <ul class="teaching">
             <li><span class="course">Development Economics (PP454E)</span> &middot; Teaching Fellow, Executive MPA/MPP &middot; 2025, 2026</li>
