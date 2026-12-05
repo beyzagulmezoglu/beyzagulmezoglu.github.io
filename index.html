@@ -47,11 +47,15 @@ h2 { font-size: 20px; font-weight: 500; font-variant: small-caps; letter-spacing
 .toggle::after { content: " +"; }
 .toggle[aria-expanded="true"] { background: var(--accent); color: #fff; }
 .toggle[aria-expanded="true"]::after { content: " \2212"; }
-.pill-link { color: #fff; background: var(--accent); }
-.pill-link:hover { text-decoration: none; opacity: 0.88; }
+.pill-link { color: var(--accent); background: transparent; }
+.pill-link:hover { text-decoration: none; background: var(--accent); color: #fff; }
+.new-tag { color: #c62828; font-weight: 600; font-size: 12px; letter-spacing: 0.03em; }
+.pill-link:hover .new-tag { color: #fff; }
+.status-tag { font-size: 13.5px; line-height: 1.5; color: var(--muted); border: 1px solid #c9c9c9; border-radius: 999px; padding: 2px 12px; cursor: default; }
 .panel { margin-top: 10px; font-size: 15px; color: var(--muted); }
 .panel p { margin-bottom: 4px; }
 .about p, .panel p, .venue { text-align: justify; hyphens: auto; }
+.panel[id^="abs-"] p { font-size: 14px; font-style: italic; line-height: 1.6; }
 
 /* Teaching */
 .teach-place { font-size: 15px; font-style: italic; margin-top: 4px; }
@@ -109,12 +113,12 @@ footer { margin-top: 8px; padding: 16px 0 48px; border-top: 1px solid var(--line
             <h3><a class="title-link" href="drafts/wb_geography.pdf" target="_blank">The Geography of Development Programs</a></h3>
             <p class="authors">with <a href="https://www.martamorando.com/" target="_blank">Marta Morando</a> and <a href="https://sites.google.com/view/eddyzou/home" target="_blank">Eddy Zou</a></p>
             <div class="toggles">
-                <a class="pill-link" href="drafts/wb_geography.pdf" target="_blank">Draft</a>
+                <a class="pill-link" href="drafts/wb_geography.pdf" target="_blank">Draft <span class="new-tag">NEW!</span></a>
                 <button class="toggle" type="button" aria-expanded="false" data-target="abs-1">Abstract</button>
                 <button class="toggle" type="button" aria-expanded="false" data-target="info-1">Funding &amp; presentations</button>
             </div>
             <!-- ABSTRACT: replace the text in brackets with your abstract -->
-            <div class="panel" id="abs-1" hidden><p>[Paste the abstract here.]</p></div>
+            <div class="panel" id="abs-1" hidden><p>International organisations devote substantial resources to improving the economic lives of the poor. Yet we know little about how these resources are distributed and why. In this paper, we provide the first systematic evidence on where development programs go within countries. We assemble a new dataset linking roughly 5,000 geocoded World Bank projects across 130 countries over 1995–2023 to district-level nighttime lights and complete records of the personnel assigned to each project. We find that World Bank projects flow disproportionately to richer areas: only 31% of all projects land in districts significantly poorer than their neighbours within the same province; in sharp contrast, 51% of projects exhibit positive “site selection,” landing in districts significantly richer than neighboring districts. The pattern is pervasive across sectors and is not explained by population-based targeting. It does not reflect a gain in performance: projects in richer areas are no more successful according to the World Bank’s own independent ratings. Supply-side factors related to World Bank personnel help explain where projects are located. Through a variance decomposition, we document that World Bank project managers account for a sizeable share of the total variation in site selection, more than year, sector, and country fixed effects combined. These findings suggest that where aid goes within countries is shaped not only by the needs of the recipient country but also by the organizational structure of the agencies that deliver it.</p></div>
             <div class="panel" id="info-1" hidden>
                 <p><span class="label">Funding:</span> STICERD</p>
                 <p><span class="label">Presentations:</span> LSE Department of Economics; IFS/STICERD/UCL Development Work in Progress Seminar; Warwick-LSE Political Economy Conference; World Bank 11th Urbanization and Development Conference*; Yale Y-Rise Conference 2026*</p>
@@ -128,7 +132,7 @@ footer { margin-top: 8px; padding: 16px 0 48px; border-top: 1px solid var(--line
                 <button class="toggle" type="button" aria-expanded="false" data-target="abs-2">Abstract</button>
                 <button class="toggle" type="button" aria-expanded="false" data-target="info-2">Funding &amp; presentations</button>
             </div>
-            <div class="panel" id="abs-2" hidden><p>I characterize the relationship between marital status and labor market outcomes across genders and 45 countries. My analysis shows that marriage is associated with large labor market penalties for women and premiums for men — and that divorce sharply reverses both. Using repeated cross-section data covering 33 million individuals between 2000 and 2024, I employ a cohort-matching approach to construct a synthetic panel. Higher marriage rates are associated with lower employment, a shift to part-time work, and lower income for women, while the exact opposite holds for men. These patterns reverse for divorce: women gain on average, and men lose, across various employment and income measures. I hypothesize that this is largely driven by household specialization in which women disproportionally take on domestic tasks, an arrangement from which men’s labor market outcomes benefit. In support of this channel, I show that the divorce penalty for men is concentrated entirely among fathers. I further show that the marriage penalty is distinct from the child penalty: women without children experience it equally. Recovery from the marriage penalty depends on the nature of its drivers. Women in low-skill occupations exhibit larger divorce premiums than their high-skill counterparts, offering suggestive evidence that state factors, as compared to flow factors, are harder to reverse. Turning to cross-country heterogeneity, the male marriage premium is largest in lower-income, higher-inequality countries and attenuates along the development spectrum. Analysis of legal frameworks reveals two further results: higher barriers to divorce are associated with larger divorce premiums for women, consistent with positive selection into divorce; and women re-enter the labor force upon divorce even where doing so costs them their alimony entitlements, pointing toward preference rather than financial necessity as the dominant driver of re-entry.</p></div>
+            <div class="panel" id="abs-2" hidden><p>We characterize the relationship between marital status and labor market outcomes across genders and 45 countries. Our analysis shows that marriage is associated with large labor market penalties for women and premiums for men — and that divorce sharply reverses both. Using repeated cross-section data covering 33 million individuals between 2000 and 2024, we employ a cohort-matching approach to construct a synthetic panel. Higher marriage rates are associated with lower employment, a shift to part-time work, and lower income for women, while the exact opposite holds for men. These patterns reverse for divorce: women gain on average, and men lose, across various employment and income measures. We hypothesize that this is largely driven by household specialization in which women disproportionally take on domestic tasks, an arrangement from which men’s labor market outcomes benefit. In support of this channel, we show that the divorce penalty for men is concentrated entirely among fathers. We further show that the marriage penalty is distinct from the child penalty: women without children experience it equally. Recovery from the marriage penalty depends on the nature of its drivers. Women in low-skill occupations exhibit larger divorce premiums than their high-skill counterparts, offering suggestive evidence that state factors, as compared to flow factors, are harder to reverse. Turning to cross-country heterogeneity, the male marriage premium is largest in lower-income, higher-inequality countries and attenuates along the development spectrum. Analysis of legal frameworks reveals two further results: higher barriers to divorce are associated with larger divorce premiums for women, consistent with positive selection into divorce; and women re-enter the labor force upon divorce even where doing so costs them their alimony entitlements, pointing toward preference rather than financial necessity as the dominant driver of re-entry.</p></div>
             <div class="panel" id="info-2" hidden>
                 <p><span class="label">Funding:</span> STICERD and Hub for Equal Representation (H.E.R.)</p>
                 <p><span class="label">Presentations:</span> LSE Applied Microeconomics Seminar</p>
@@ -141,16 +145,15 @@ footer { margin-top: 8px; padding: 16px 0 48px; border-top: 1px solid var(--line
             <div class="toggles">
                 <button class="toggle" type="button" aria-expanded="false" data-target="abs-3">Abstract</button>
             </div>
-            <div class="panel" id="abs-3" hidden><p>[Paste the abstract here.]</p></div>
+            <div class="panel" id="abs-3" hidden><p>Are political attitudes responsive to severe infrastructure failures? We study how exposure to recurrent power outages impacts citizens’ satisfaction with service delivery and attitudes towards their government, in the context of the South African electricity crisis. Exploiting plausibly exogenous variation in load shedding exposure across interview dates, we compare attitudes of survey respondents interviewed at different intensities of the blackout regime. Citizens update negatively on electricity satisfaction: a 10 percentage point increase in exposure intensity reduces satisfaction by one quarter of the total decline over the crisis period. This satisfaction response reflects accumulated load shedding experience rather than anticipation of future blackouts, with evidence of recency bias in the way electricity judgments are formed. The domain-specific impacts do not extend to measures of political trust, hinting at the complexity of political accountability in contexts where public services are provided through state-owned utilities.</p></div>
         </article>
 
         <article class="paper">
             <h3>Advancing Women&rsquo;s Political Representation through Cross-Party Networks in Nepal</h3>
             <p class="authors">with Michael Callen, Stefano Fiorin, Prabin Khadka, and Rohini Pande</p>
             <div class="toggles">
-                <button class="toggle" type="button" aria-expanded="false" data-target="abs-4">Abstract</button>
+                <span class="status-tag">Fieldwork on-going</span>
             </div>
-            <div class="panel" id="abs-4" hidden><p>[Paste the abstract here.]</p></div>
         </article>
 
         <!-- To add a paper, copy everything from <article class="paper"> to </article> and paste it here. -->
@@ -159,15 +162,16 @@ footer { margin-top: 8px; padding: 16px 0 48px; border-top: 1px solid var(--line
     <section id="writing">
         <h2>Other Writing</h2>
         <article class="paper">
-            <h3>Shocks and Coping for Jordanians and Refugees</h3>
+            <h3><a class="title-link" href="https://erf.org.eg/publications/shocks-and-coping-for-jordanians-and-syrians/" target="_blank">Shocks and Coping for Jordanians and Refugees</a></h3>
             <p class="authors">with <a href="https://www.sarah-winton.com/" target="_blank">Sarah Winton</a></p>
             <p class="venue">Book chapter in R. Assaad and C. Krafft (eds.), Economic Research Forum, Oxford University Press. <em>Forthcoming.</em></p>
+            <div class="toggles"><a class="pill-link" href="https://erf.org.eg/publications/shocks-and-coping-for-jordanians-and-syrians/" target="_blank">Working paper</a></div>
         </article>
         <article class="paper">
-            <!-- To link the policy brief, wrap the title like this: <a href="ADDRESS" target="_blank">Title</a> -->
-            <h3>Prevalence of Shocks and Constrained Coping in Jordan</h3>
+            <h3><a class="title-link" href="https://erf.org.eg/publications/shocks-and-constrained-coping-in-jordan/" target="_blank">Prevalence of Shocks and Constrained Coping in Jordan</a></h3>
             <p class="authors">with <a href="https://www.sarah-winton.com/" target="_blank">Sarah Winton</a></p>
             <p class="venue">Economic Research Forum Policy Brief, February 2026</p>
+            <div class="toggles"><a class="pill-link" href="https://erf.org.eg/publications/shocks-and-constrained-coping-in-jordan/" target="_blank">Policy brief</a></div>
         </article>
     </section>
 
