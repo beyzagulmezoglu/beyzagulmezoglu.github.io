@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beyzagulmezoglu.github.io/sitemap.xml
